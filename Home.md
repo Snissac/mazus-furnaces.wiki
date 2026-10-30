@@ -1,6 +1,6 @@
 # Mazu's Furnaces: datapacks and KubeJS
 
-Everything in Mazu's Furnaces that a modpack usually wants to change is data: recipes, recycling and (on NeoForge) fuels.
+Everything in Mazu's Furnaces that a modpack usually wants to change is data: recipes, recycling and fuels.
 You can change it with a datapack or with KubeJS.
 
 | Page | What it covers |
@@ -13,11 +13,11 @@ You can change it with a datapack or with KubeJS.
 
 ## Where the files go
 
-| Minecraft | Recipes | Fuels (NeoForge) |
+| Minecraft | Recipes | Fuels |
 |---|---|---|
-| 1.20.1 | `data/<namespace>/recipes/` | none |
-| 1.21.1 | `data/<namespace>/recipe/` | `data/mazusfurnaces/data_maps/item/kiln_fuels.json` |
-| 26.x | `data/<namespace>/recipe/` | `data/mazusfurnaces/data_maps/item/kiln_fuels.json` |
+| 1.20.1 | `data/<namespace>/recipes/` | `data/mazusfurnaces/data_maps/item/kiln_fuels.json` |
+| 1.21.1 | `data/<namespace>/recipe/` | `data/mazusfurnaces/data_maps/item/kiln_fuels.json` (NeoForge only) |
+| 26.x | `data/<namespace>/recipe/` | `data/mazusfurnaces/data_maps/item/kiln_fuels.json` (NeoForge; Forge and Fabric 26.3) |
 
 Use your own namespace for new recipes. To replace a built-in recipe, use the same path as the original
 (for example `data/mazusfurnaces/recipe/kiln/brick.json`). The built-in recipes are in the mod jar, under the same
