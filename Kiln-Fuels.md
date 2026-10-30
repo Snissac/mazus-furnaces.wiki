@@ -1,8 +1,8 @@
 All furnaces in the mod use their own fuel list, separate from vanilla burn times. Each fuel has a burn time, the
 temperature it can reach and how fast it heats.
 
-> **NeoForge only for now.** On NeoForge the list is a data map that datapacks can change. On Forge and Fabric it is
-> built into the mod.
+> Datapacks can change the list on NeoForge, and on Forge and Fabric 1.20.1 and 26.3 from version 0.3.1. On Forge and
+> Fabric 1.21.1, 26.1.2 and 26.2 the list is built into the mod.
 
 ## File
 
