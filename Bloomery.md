@@ -12,7 +12,7 @@ A stone and clay stack where ore and charcoal burn together. This is where your 
 
 ## How to build it
 
-![Bloomery recipe](images/craft-bloomery.png)
+<img src="images/craft-bloomery.png" alt="Bloomery recipe" width="384">
 
 It needs a 2 × 2 × 2 space. Stone bricks and smooth stone both work for the bottom row, and both come from the
 [Clay Kiln](Clay-Kiln).
@@ -28,10 +28,10 @@ enough for any ore here, so use charcoal or coal.
 
 | | |
 |---|---|
-| ![Iron with charcoal](images/charge-bloomery-iron_ingot.png) | **Iron** with charcoal: a clean ingot. |
-| ![Iron with coal](images/charge-bloomery-iron_with_coal.png) | **Iron** with coal: an ingot plus 4 [Sulfur Slag](Byproducts). |
-| ![Copper](images/charge-bloomery-copper_ingot.png) | **Copper**: 1085 °C. |
-| ![Gold](images/charge-bloomery-gold_ingot.png) | **Gold**: 1064 °C. |
+| <img src="images/charge-bloomery-iron_ingot.png" alt="Iron with charcoal" width="344"> | **Iron** with charcoal: a clean ingot. |
+| <img src="images/charge-bloomery-iron_with_coal.png" alt="Iron with coal" width="344"> | **Iron** with coal: an ingot plus 4 [Sulfur Slag](Byproducts). |
+| <img src="images/charge-bloomery-copper_ingot.png" alt="Copper" width="344"> | **Copper**: 1085 °C. |
+| <img src="images/charge-bloomery-gold_ingot.png" alt="Gold" width="344"> | **Gold**: 1064 °C. |
 
 Each batch is 1 ore into 1 ingot and takes 10 s, and one charcoal or coal lasts for 6 batches. The time doesn't change
 with temperature: a hotter fire only reaches the minimum sooner.

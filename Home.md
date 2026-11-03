@@ -8,18 +8,18 @@ minimum temperature.
 
 | | |
 |---|---|
-| ![](images/icon-clay_kiln.png) | **[Player Guide](Getting-Started)**: how to build each furnace, what to burn in it and what it makes. Start here if you just want to play. |
-| ![](images/icon-iron_furnace.png) | **[For Modpack Makers](Modpack-Guide)**: datapack and KubeJS formats, recipe fields, fuel values, tags and config. |
+| <img src="images/icon-clay_kiln.png" alt="" width="32"> | **[Player Guide](Getting-Started)**: how to build each furnace, what to burn in it and what it makes. Start here if you just want to play. |
+| <img src="images/icon-iron_furnace.png" alt="" width="32"> | **[For Modpack Makers](Modpack-Guide)**: datapack and KubeJS formats, recipe fields, fuel values, tags and config. |
 
 ## The ladder
 
 | | Furnace | Reaches | Good for |
 |---|---|---|---|
-| ![](images/icon-earth_lining.png) | **[Pit Kiln](Pit-Kiln)** | 700 °C | Your first bricks and charcoal |
-| ![](images/icon-clay_kiln.png) | **[Clay Kiln](Clay-Kiln)** | 1200 °C | Stone, glass, glazed terracotta |
-| ![](images/icon-bloomery.png) | **[Bloomery](Bloomery)** | 1300 °C | Your first metal: iron, copper, gold |
-| ![](images/icon-iron_furnace.png) | **[Iron Furnace](Iron-Furnace)** | 1400 °C (1800 °C lined) | More ingots per ore, faster heating |
-| ![](images/icon-nether_forge.png) | **[Nether Forge](Nether-Forge)** | 2000 °C | Netherite |
+| <img src="images/icon-earth_lining.png" alt="" width="32"> | **[Pit Kiln](Pit-Kiln)** | 700 °C | Your first bricks and charcoal |
+| <img src="images/icon-clay_kiln.png" alt="" width="32"> | **[Clay Kiln](Clay-Kiln)** | 1200 °C | Stone, glass, glazed terracotta |
+| <img src="images/icon-bloomery.png" alt="" width="32"> | **[Bloomery](Bloomery)** | 1300 °C | Your first metal: iron, copper, gold |
+| <img src="images/icon-iron_furnace.png" alt="" width="32"> | **[Iron Furnace](Iron-Furnace)** | 1400 °C (1800 °C lined) | More ingots per ore, faster heating |
+| <img src="images/icon-nether_forge.png" alt="" width="32"> | **[Nether Forge](Nether-Forge)** | 2000 °C | Netherite |
 
 ## Help
 

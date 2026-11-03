@@ -13,7 +13,7 @@ into netherite.
 
 ## How to build it
 
-![Nether Forge recipe](images/craft-nether_forge.png)
+<img src="images/craft-nether_forge.png" alt="Nether Forge recipe" width="384">
 
 ## How to use it
 
@@ -24,15 +24,15 @@ fuel, the hottest burns first.
 
 | Fuel | Reaches | Enough for |
 |---|---|---|
-| ![](images/icon-lava_bucket.png) Lava bucket | 1600 °C | Everything except the netherite ingot |
-| ![](images/icon-blaze_rod.png) Blaze rod | 1800 °C | Everything |
+| <img src="images/icon-lava_bucket.png" alt="" width="32"> Lava bucket | 1600 °C | Everything except the netherite ingot |
+| <img src="images/icon-blaze_rod.png" alt="" width="32"> Blaze rod | 1800 °C | Everything |
 
 ## Netherite
 
 | | |
 |---|---|
-| ![Netherite scrap](images/charge-nether_forge-netherite_scrap.png) | **Netherite scrap** from ancient debris: 1500 °C, 20 s. A lava bucket does the job. |
-| ![Netherite ingot](images/charge-nether_forge-netherite_ingot.png) | **Netherite ingot**: 4 scrap and 4 gold, one per slot, with the ninth slot left for fuel. 1700 °C, 40 s. **Needs blaze rods.** |
+| <img src="images/charge-nether_forge-netherite_scrap.png" alt="Netherite scrap" width="344"> | **Netherite scrap** from ancient debris: 1500 °C, 20 s. A lava bucket does the job. |
+| <img src="images/charge-nether_forge-netherite_ingot.png" alt="Netherite ingot" width="344"> | **Netherite ingot**: 4 scrap and 4 gold, one per slot, with the ninth slot left for fuel. 1700 °C, 40 s. **Needs blaze rods.** |
 
 The crafting table recipe for the netherite ingot is gone. Stacks in the slots are kept for the next batches, so load
 several at once.
@@ -43,5 +43,5 @@ Iron, copper and gold make 4 ingots from 3 ores in 10 s, faster than in the Iron
 
 | | |
 |---|---|
-| ![Iron](images/charge-nether_forge-iron_ingot.png) | ![Iron with coal in the load](images/charge-nether_forge-iron_with_coal_in_charge.png) |
-| ![Copper](images/charge-nether_forge-copper_ingot.png) | ![Gold](images/charge-nether_forge-gold_ingot.png) |
+| <img src="images/charge-nether_forge-iron_ingot.png" alt="Iron" width="344"> | <img src="images/charge-nether_forge-iron_with_coal_in_charge.png" alt="Iron with coal in the load" width="344"> |
+| <img src="images/charge-nether_forge-copper_ingot.png" alt="Copper" width="344"> | <img src="images/charge-nether_forge-gold_ingot.png" alt="Gold" width="344"> |

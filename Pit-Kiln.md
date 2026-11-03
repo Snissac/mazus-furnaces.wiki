@@ -14,7 +14,7 @@ A pit dug in the ground and lined with packed earth, where a smouldering fire ch
 
 1. Craft **Earth Lining**:
 
-   ![Earth Lining recipe](images/craft-earth_lining.png)
+   <img src="images/craft-earth_lining.png" alt="Earth Lining recipe" width="384">
 
 2. Dig a hole 1 block deep. The floor and all 4 walls must be solid, full, non-flammable blocks, and the hole and the
    space above it must be free of fluids.
@@ -43,9 +43,9 @@ The top slot takes what you want to fire, and the bottom slot takes the fuel. Th
 
 | | |
 |---|---|
-| ![Charcoal in the Pit Kiln](images/kiln-charcoal_from_pit.png) | **Charcoal**: 30 s at 400 °C. You'll need it for the Bloomery. |
-| ![Brick](images/kiln-brick.png) | **Bricks**: 15 s at 600 °C. Everything in the next furnaces starts here. |
-| ![Terracotta](images/kiln-terracotta.png) | **Terracotta**: 22.5 s at 700 °C, right at the Pit Kiln's limit. |
+| <img src="images/kiln-charcoal_from_pit.png" alt="Charcoal in the Pit Kiln" width="364"> | **Charcoal**: 30 s at 400 °C. You'll need it for the Bloomery. |
+| <img src="images/kiln-brick.png" alt="Brick" width="364"> | **Bricks**: 15 s at 600 °C. Everything in the next furnaces starts here. |
+| <img src="images/kiln-terracotta.png" alt="Terracotta" width="364"> | **Terracotta**: 22.5 s at 700 °C, right at the Pit Kiln's limit. |
 
 Those are base times. A kiln works up to twice as fast the closer it gets to its limit.
 

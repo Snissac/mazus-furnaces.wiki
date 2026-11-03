@@ -3,9 +3,9 @@ and the [Nether Forge](Nether-Forge). You get back metal for the durability they
 
 | | |
 |---|---|
-| ![Iron pickaxe](images/recycle-iron_pickaxe.png) | ![Golden chestplate](images/recycle-golden_chestplate.png) |
-| ![Chainmail helmet](images/recycle-chainmail_helmet.png) | ![Iron horse armor](images/recycle-iron_horse_armor.png) |
-| ![Bucket](images/recycle-bucket.png) | |
+| <img src="images/recycle-iron_pickaxe.png" alt="Iron pickaxe" width="324"> | <img src="images/recycle-golden_chestplate.png" alt="Golden chestplate" width="324"> |
+| <img src="images/recycle-chainmail_helmet.png" alt="Chainmail helmet" width="324"> | <img src="images/recycle-iron_horse_armor.png" alt="Iron horse armor" width="324"> |
+| <img src="images/recycle-bucket.png" alt="Bucket" width="324"> | |
 
 ## How much you get back
 

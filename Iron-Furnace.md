@@ -13,7 +13,7 @@ An iron-clad furnace with bellows forcing air into the fire. More air means more
 
 ## How to build it
 
-![Iron Furnace recipe](images/craft-iron_furnace.png)
+<img src="images/craft-iron_furnace.png" alt="Iron Furnace recipe" width="384">
 
 ## How to use it
 
@@ -29,10 +29,10 @@ copper and gold.
 
 | | |
 |---|---|
-| ![Iron](images/charge-iron_furnace-iron_ingot.png) | **Iron**: 3 ores into 4 ingots, in 15 s. |
-| ![Iron with coal](images/charge-iron_furnace-iron_with_coal.png) | **Iron with coal** burning or in the load: 8 [Sulfur Slag](Byproducts) as well. |
-| ![Copper](images/charge-iron_furnace-copper_ingot.png) | **Copper**: 3 into 4. |
-| ![Gold](images/charge-iron_furnace-gold_ingot.png) | **Gold**: 3 into 4. |
+| <img src="images/charge-iron_furnace-iron_ingot.png" alt="Iron" width="344"> | **Iron**: 3 ores into 4 ingots, in 15 s. |
+| <img src="images/charge-iron_furnace-iron_with_coal.png" alt="Iron with coal" width="344"> | **Iron with coal** burning or in the load: 8 [Sulfur Slag](Byproducts) as well. |
+| <img src="images/charge-iron_furnace-copper_ingot.png" alt="Copper" width="344"> | **Copper**: 3 into 4. |
+| <img src="images/charge-iron_furnace-gold_ingot.png" alt="Gold" width="344"> | **Gold**: 3 into 4. |
 
 Eight slots of ore leave one for the fuel. One charcoal or coal lasts for a little over 2.5 batches here.
 

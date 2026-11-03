@@ -5,8 +5,8 @@ plus tabs for recycling and fuels, with temperatures, times and byproducts. The 
 
 | | |
 |---|---|
-| ![A kiln recipe in JEI](images/kiln-brick.png) | ![A charge recipe in JEI](images/charge-bloomery-iron_with_coal.png) |
-| ![A recycling recipe in JEI](images/recycle-iron_pickaxe.png) | ![A fuel in JEI](images/fuel-coal.png) |
+| <img src="images/kiln-brick.png" alt="A kiln recipe in JEI" width="364"> | <img src="images/charge-bloomery-iron_with_coal.png" alt="A charge recipe in JEI" width="344"> |
+| <img src="images/recycle-iron_pickaxe.png" alt="A recycling recipe in JEI" width="324"> | <img src="images/fuel-coal.png" alt="A fuel in JEI" width="376"> |
 
 ## Overgeared
 

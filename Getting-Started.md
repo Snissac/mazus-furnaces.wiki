@@ -10,35 +10,35 @@ than the last one and opens up new recipes.
 Craft **Earth Lining** from dirt, dig a 1-block hole and use the lining on its floor. Burn sticks to fire clay into
 bricks and logs into charcoal. See [Pit Kiln](Pit-Kiln).
 
-![Earth Lining recipe](images/craft-earth_lining.png)
+<img src="images/craft-earth_lining.png" alt="Earth Lining recipe" width="384">
 
 ### 2. Build a Clay Kiln
 
 Fire enough clay for 6 brick blocks and stack them into a **Clay Kiln**. It takes any fuel and fires stone, glass and
 glazed terracotta. Don't overheat it: above 1200 °C it cracks. See [Clay Kiln](Clay-Kiln).
 
-![Clay Kiln recipe](images/craft-clay_kiln.png)
+<img src="images/craft-clay_kiln.png" alt="Clay Kiln recipe" width="384">
 
 ### 3. Smelt your first metal in a Bloomery
 
 Bricks, a campfire and stone bricks (or smooth stone) make a **Bloomery**. Put ore and charcoal in together: you get
 your first iron, copper and gold. See [Bloomery](Bloomery).
 
-![Bloomery recipe](images/craft-bloomery.png)
+<img src="images/craft-bloomery.png" alt="Bloomery recipe" width="384">
 
 ### 4. Upgrade to the Iron Furnace
 
 The **Iron Furnace** turns 3 ores into 4 ingots, and its bellows make every fuel burn 200 °C hotter. See
 [Iron Furnace](Iron-Furnace).
 
-![Iron Furnace recipe](images/craft-iron_furnace.png)
+<img src="images/craft-iron_furnace.png" alt="Iron Furnace recipe" width="384">
 
 ### 5. Light the Nether Forge
 
 Obsidian, blaze powder and nether bricks make the **Nether Forge**, the only furnace that handles netherite. See
 [Nether Forge](Nether-Forge).
 
-![Nether Forge recipe](images/craft-nether_forge.png)
+<img src="images/craft-nether_forge.png" alt="Nether Forge recipe" width="384">
 
 ## Three things to know
 

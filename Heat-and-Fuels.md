@@ -7,18 +7,18 @@ fuel, but never past its own limit. The exception is the unlined [Clay Kiln](Cla
 
 | | Fuel | Reaches | Burns for | Heating speed |
 |---|---|---|---|---|
-| ![](images/icon-stick.png) | Sticks, bowls, saplings | 700 °C | 5 s | ×0.75 |
+| <img src="images/icon-stick.png" alt="" width="32"> | Sticks, bowls, saplings | 700 °C | 5 s | ×0.75 |
 | | Wooden tools | 700 °C | 10 s | ×0.75 |
 | | Leaves, grass and similar plants | 700 °C | 2 to 3 s | ×0.75 |
 | | Hay bale | 700 °C | 27 s | ×0.75 |
-| ![](images/icon-oak_planks.png) | Logs, planks, wooden stairs | 950 °C | 15 s | ×0.85 |
+| <img src="images/icon-oak_planks.png" alt="" width="32"> | Logs, planks, wooden stairs | 950 °C | 15 s | ×0.85 |
 | | Wooden slabs | 950 °C | 7.5 s | ×0.85 |
-| ![](images/icon-charcoal.png) | Charcoal | 1100 °C | 80 s | ×1 |
-| ![](images/icon-coal.png) | Coal | 1200 °C | 80 s | ×1.25 |
+| <img src="images/icon-charcoal.png" alt="" width="32"> | Charcoal | 1100 °C | 80 s | ×1 |
+| <img src="images/icon-coal.png" alt="" width="32"> | Coal | 1200 °C | 80 s | ×1.25 |
 | | Block of coal | 1200 °C | 800 s | ×1.25 |
-| ![](images/icon-magma_block.png) | Magma block | 1300 °C | 40 s | ×1.25 |
-| ![](images/icon-lava_bucket.png) | Lava bucket | 1600 °C | 1000 s | ×1.5 |
-| ![](images/icon-blaze_rod.png) | Blaze rod | 1800 °C | 120 s | ×2 |
+| <img src="images/icon-magma_block.png" alt="" width="32"> | Magma block | 1300 °C | 40 s | ×1.25 |
+| <img src="images/icon-lava_bucket.png" alt="" width="32"> | Lava bucket | 1600 °C | 1000 s | ×1.5 |
+| <img src="images/icon-blaze_rod.png" alt="" width="32"> | Blaze rod | 1800 °C | 120 s | ×2 |
 
 ## Which furnace takes what
 

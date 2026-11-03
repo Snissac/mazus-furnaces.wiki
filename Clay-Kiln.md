@@ -13,7 +13,7 @@ glazed ceramics. Fired too hot, the clay starts to crack.
 
 ## How to build it
 
-![Clay Kiln recipe](images/craft-clay_kiln.png)
+<img src="images/craft-clay_kiln.png" alt="Clay Kiln recipe" width="384">
 
 The recipe takes 6 brick blocks. Furnaces in villages and other structures become Clay Kilns too, so keep an eye out.
 
@@ -37,9 +37,9 @@ the wear reaches the maximum, the kiln crumbles.
 
 | Do this | And this happens |
 |---|---|
-| ![](images/icon-water_bucket.png) Put a **water bucket** in the fuel slot | The fire goes out at once and you get the empty bucket back. |
-| ![](images/icon-clay_ball.png) Right-click the kiln with a **clay ball** | Repairs 2% of the cracks per ball. |
-| ![](images/icon-obsidian_lining.png) Install an **Obsidian Lining** | The limit goes up to 1800 °C, so it stops overheating. |
+| <img src="images/icon-water_bucket.png" alt="" width="32"> Put a **water bucket** in the fuel slot | The fire goes out at once and you get the empty bucket back. |
+| <img src="images/icon-clay_ball.png" alt="" width="32"> Right-click the kiln with a **clay ball** | Repairs 2% of the cracks per ball. |
+| <img src="images/icon-obsidian_lining.png" alt="" width="32"> Install an **Obsidian Lining** | The limit goes up to 1800 °C, so it stops overheating. |
 
 The temperatures to watch: magma blocks (1300 °C), lava (1600 °C) and blaze rods (1800 °C) all overheat an unlined kiln.
 Coal, at 1200 °C, is the hottest safe fuel.
@@ -49,7 +49,7 @@ Otherwise it keeps its cracks when you pick it up.
 
 ## Obsidian Lining
 
-![Obsidian Lining recipe](images/craft-obsidian_lining.png)
+<img src="images/craft-obsidian_lining.png" alt="Obsidian Lining recipe" width="384">
 
 Goes in the upgrade slot of the Clay Kiln and the [Iron Furnace](Iron-Furnace). It raises the limit to 1800 °C.
 
@@ -57,9 +57,9 @@ Goes in the upgrade slot of the Clay Kiln and the [Iron Furnace](Iron-Furnace). 
 
 | | |
 |---|---|
-| ![Smooth stone](images/kiln-smooth_stone.png) | ![Stone](images/kiln-stone.png) |
-| ![Glass](images/kiln-glass.png) | ![Charcoal](images/kiln-charcoal.png) |
-| ![Glazed terracotta](images/kiln-white_glazed_terracotta.png) | ![Sulfur powder](images/kiln-sulfur_powder.png) |
+| <img src="images/kiln-smooth_stone.png" alt="Smooth stone" width="364"> | <img src="images/kiln-stone.png" alt="Stone" width="364"> |
+| <img src="images/kiln-glass.png" alt="Glass" width="364"> | <img src="images/kiln-charcoal.png" alt="Charcoal" width="364"> |
+| <img src="images/kiln-white_glazed_terracotta.png" alt="Glazed terracotta" width="364"> | <img src="images/kiln-sulfur_powder.png" alt="Sulfur powder" width="364"> |
 
 See every recipe in [Firing Recipes](Firing-Recipes). The next step is the [Bloomery](Bloomery).
 
@@ -67,4 +67,4 @@ See every recipe in [Firing Recipes](Firing-Recipes). The next step is the [Bloo
 
 With the vanilla furnace removed, the smoker is crafted around a Clay Kiln:
 
-![Smoker recipe](images/craft-smoker_from_clay_kiln.png)
+<img src="images/craft-smoker_from_clay_kiln.png" alt="Smoker recipe" width="384">
