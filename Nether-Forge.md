@@ -1,0 +1,49 @@
+# Nether Forge
+
+Obsidian walls around a fire fed with what burns in the Nether. The only forge hot enough to fuse ancient scrap with gold
+into netherite.
+
+![A burning Nether Forge](images/nether_forge-lit.gif)
+
+| | |
+|---|---|
+| **Size** | 2 × 2 × 2 blocks |
+| **Max temperature** | 2000 °C |
+| **Heats / cools** | 1 °C per tick / 0.3 °C per tick |
+| **Fuels** | 1500 °C or more: lava bucket, blaze rod |
+| **Fuel lasts** | 100% of its normal burn time |
+
+## How to build it
+
+![Nether Forge recipe](images/craft-nether_forge.png)
+
+## How to use it
+
+![The Nether Forge screen](images/gui-nether_forge.png)
+
+Material and fuel share the 3 × 3 grid. A lava bucket gives the empty bucket back in the grid. If you load more than one
+fuel, the hottest burns first.
+
+| Fuel | Reaches | Enough for |
+|---|---|---|
+| ![](images/icon-lava_bucket.png) Lava bucket | 1600 °C | Everything except the netherite ingot |
+| ![](images/icon-blaze_rod.png) Blaze rod | 1800 °C | Everything |
+
+## Netherite
+
+| | |
+|---|---|
+| ![Netherite scrap](images/charge-nether_forge-netherite_scrap.png) | **Netherite scrap** from ancient debris: 1500 °C, 20 s. A lava bucket does the job. |
+| ![Netherite ingot](images/charge-nether_forge-netherite_ingot.png) | **Netherite ingot**: 4 scrap and 4 gold, one per slot, with the ninth slot left for fuel. 1700 °C, 40 s. **Needs blaze rods.** |
+
+The crafting table recipe for the netherite ingot is gone. Stacks in the slots are kept for the next batches, so load
+several at once.
+
+## Other metals
+
+Iron, copper and gold make 4 ingots from 3 ores in 10 s, faster than in the Iron Furnace.
+
+| | |
+|---|---|
+| ![Iron](images/charge-nether_forge-iron_ingot.png) | ![Iron with coal in the load](images/charge-nether_forge-iron_with_coal_in_charge.png) |
+| ![Copper](images/charge-nether_forge-copper_ingot.png) | ![Gold](images/charge-nether_forge-gold_ingot.png) |
