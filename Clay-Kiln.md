@@ -1,5 +1,3 @@
-# Clay Kiln
-
 A brick dome with a chimney. The draft feeds the fire and the thick walls hold the heat, enough to fire stone, glass and
 glazed ceramics. Fired too hot, the clay starts to crack.
 

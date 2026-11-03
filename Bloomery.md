@@ -1,5 +1,3 @@
-# Bloomery
-
 A stone and clay stack where ore and charcoal burn together. This is where your first metal comes from.
 
 ![A burning Bloomery](images/bloomery-lit.gif)

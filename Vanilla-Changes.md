@@ -1,5 +1,3 @@
-# Vanilla Changes
-
 What's different from vanilla Minecraft:
 
 | | Item | What changes |

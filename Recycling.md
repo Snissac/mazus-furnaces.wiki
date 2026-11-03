@@ -1,5 +1,3 @@
-# Recycling
-
 Worn iron and gold tools, armor and buckets melt back down in the [Bloomery](Bloomery), the [Iron Furnace](Iron-Furnace)
 and the [Nether Forge](Nether-Forge). You get back metal for the durability they have left.
 

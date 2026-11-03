@@ -1,5 +1,3 @@
-# Iron Furnace
-
 An iron-clad furnace with bellows forcing air into the fire. More air means more heat, and more metal out of every ore.
 
 ![The Iron Furnace with its door opening](images/iron_furnace-door.gif)

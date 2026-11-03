@@ -1,5 +1,3 @@
-# Byproducts
-
 ## ![](images/icon-sulfur_slag.png) Sulfur Slag
 
 Smelting iron with coal leaves slag behind. It comes out in the small slot next to the ingot.

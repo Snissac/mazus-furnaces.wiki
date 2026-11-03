@@ -1,5 +1,3 @@
-# Getting Started
-
 The vanilla furnace doesn't work here, so your first fire is a hole in the ground. Every furnace you build gets hotter
 than the last one and opens up new recipes.
 

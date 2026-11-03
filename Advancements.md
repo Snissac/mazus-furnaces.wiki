@@ -1,5 +1,3 @@
-# Advancements
-
 The **Mazu's Furnaces** tab has 22 advancements that take you from your first pit to netherite. Some are secret.
 
 <details>

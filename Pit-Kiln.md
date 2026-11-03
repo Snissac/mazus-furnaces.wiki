@@ -1,5 +1,3 @@
-# Pit Kiln
-
 A pit dug in the ground and lined with packed earth, where a smouldering fire chars wood and fires your first bricks.
 
 ![A burning Pit Kiln](images/scene-pit-lit.png)

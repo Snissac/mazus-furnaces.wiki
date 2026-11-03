@@ -1,5 +1,3 @@
-# Firing Recipes
-
 Everything the [Pit Kiln](Pit-Kiln) and the [Clay Kiln](Clay-Kiln) can make, from the coolest to the hottest. The small
 icons on each card show which kiln makes it. The Pit Kiln stops at 700 °C.
 

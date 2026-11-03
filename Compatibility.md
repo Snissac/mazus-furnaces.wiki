@@ -1,5 +1,3 @@
-# Compatibility
-
 ## JEI
 
 With [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) installed, every kiln and furnace gets its own recipe tab,

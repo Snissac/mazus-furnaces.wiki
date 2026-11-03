@@ -1,5 +1,3 @@
-# Heat and Fuels
-
 A furnace heats up while the fuel burns and cools down when the fire goes out. It climbs toward the temperature of the
 fuel, but never past its own limit.
 

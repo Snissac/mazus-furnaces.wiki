@@ -1,5 +1,3 @@
-# Nether Forge
-
 Obsidian walls around a fire fed with what burns in the Nether. The only forge hot enough to fuse ancient scrap with gold
 into netherite.
 
