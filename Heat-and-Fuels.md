@@ -1,5 +1,5 @@
 A furnace heats up while the fuel burns and cools down when the fire goes out. It climbs toward the temperature of the
-fuel, but never past its own limit.
+fuel, but never past its own limit. The exception is the unlined [Clay Kiln](Clay-Kiln#cracks), which goes over and cracks.
 
 ![The temperature rising on the Heating tab](images/clay-heat.gif)
 
