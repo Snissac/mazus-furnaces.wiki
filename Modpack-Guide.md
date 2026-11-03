@@ -1,5 +1,6 @@
 # Mazu's Furnaces: datapacks and KubeJS
-nThis is the reference for modpack makers. To learn how to play, see the [Player Guide](Getting-Started).
+
+This is the reference for modpack makers. To learn how to play, see the [Player Guide](Getting-Started).
 
 Everything in Mazu's Furnaces that a modpack usually wants to change is data: recipes, recycling and fuels.
 You can change it with a datapack or with KubeJS.
