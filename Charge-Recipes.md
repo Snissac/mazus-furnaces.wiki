@@ -48,6 +48,9 @@ A recipe only works in the furnace of its type; to make the same thing in two fu
 
 - Fuel goes in the charge with the material. Leave room for it: the ingredients of one batch and the fuel share the
   9 slots.
+- The last slot of the grid (bottom right, with a gray flame when empty) burns first: whatever fuel is there is used
+  before the rest, and the other slots stay as ingredients. With no usable fuel in it, the hottest fuel in the grid
+  burns. A fuel in the other slots can still be an ingredient, like the coal in `iron_furnace/iron_with_coal_in_charge`.
 - When two recipes match, the one with `fuel` wins if that fuel is burning. This is how iron gives sulfur slag with
   coal and a clean ingot with charcoal.
 - `cookingtime` does not change with temperature: a hotter furnace does not cook faster, it only reaches the minimum

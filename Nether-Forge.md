@@ -19,8 +19,8 @@ into netherite.
 
 ![The Nether Forge screen](images/gui-nether_forge.png)
 
-Material and fuel share the 3 × 3 grid. A lava bucket gives the empty bucket back in the grid. If you load more than one
-fuel, the hottest burns first.
+Material and fuel share the 3 × 3 grid. The fuel in the last slot (bottom right) burns first; if that slot has no
+fuel, the hottest one in the grid burns. A lava bucket gives the empty bucket back in the grid.
 
 | Fuel | Reaches | Enough for |
 |---|---|---|

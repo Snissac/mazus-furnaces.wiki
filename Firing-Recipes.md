@@ -3,6 +3,9 @@ icons on each card show which kiln makes it. The Pit Kiln stops at 700 °C.
 
 For metals, see the [Bloomery](Bloomery), the [Iron Furnace](Iron-Furnace) and the [Nether Forge](Nether-Forge).
 
+Food also cooks in the Clay Kiln, at 200 °C. Items from other mods get recipes here too: see
+[Compatibility](Compatibility#items-from-other-mods).
+
 ## 100 to 200 °C
 
 | | |

@@ -19,7 +19,8 @@ An iron-clad furnace with bellows forcing air into the fire. More air means more
 
 ![The Iron Furnace screen](images/gui-iron_furnace.png)
 
-As in the [Bloomery](Bloomery), ore and fuel share the 3 × 3 grid. The small slot in the top right corner is for the
+As in the [Bloomery](Bloomery), ore and fuel share the 3 × 3 grid, and the fuel in the last slot burns first. With
+another fuel there, coal in the rest of the grid stays in the load and gives sulfur slag. The small slot in the top right corner is for the
 [Obsidian Lining](Clay-Kiln#obsidian-lining), which can't be removed while the fire is lit.
 
 **The bellows change what fuel you need.** With +200 °C, even logs (950 °C) reach 1150 °C, which is enough for iron,

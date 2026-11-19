@@ -21,7 +21,8 @@ It needs a 2 × 2 × 2 space. Stone bricks and smooth stone both work for the bo
 
 ![The Bloomery screen](images/gui-bloomery.png)
 
-**Ore and fuel go in the same 3 × 3 grid**, in any slot. Leave room for the fuel. Logs only reach 950 °C, which isn't
+**Ore and fuel go in the same 3 × 3 grid.** Put the fuel in the last slot (bottom right, marked with a gray flame):
+it burns first, and everything else stays as ore. Logs only reach 950 °C, which isn't
 enough for any ore here, so use charcoal or coal.
 
 ## What it makes
