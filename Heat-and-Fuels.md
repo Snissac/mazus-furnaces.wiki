@@ -49,6 +49,11 @@ Iron Furnace 50%.
 
 The Heating tab of the Bloomery, the Iron Furnace and the Nether Forge shows how many batches you get per fuel.
 
+## Modpacks
+
+These are the defaults. Modpacks can change the fuels with a datapack ([Kiln fuels](Kiln-Fuels)), and each
+furnace's limit, heating speed and fuel use in the config ([Furnaces](Furnaces#furnace-config)).
+
 ## Showing °F
 
 Temperatures can be shown in Fahrenheit: change it in the mod's client config.

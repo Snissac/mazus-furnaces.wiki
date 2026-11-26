@@ -97,7 +97,8 @@ Missing settings keep their defaults. Check your recipes after changing a furnac
   something else: kilns at 900 °C. Food: Clay Kiln at 200 °C. Everything else: Pit Kiln and Clay Kiln at 600 °C. Skipped: Mazu's own recipes, vanilla recipes that are not
   food, tools and armor, inputs that are already ingots or nuggets, raw ore blocks, and items that already have a recipe in that furnace. Generated recipes have ids
   `mazusfurnaces:generated/<furnace>/<namespace>/<path>` and are not in any datapack, so turn this off to replace them
-  with your own.
+  with your own. From version 0.4.1, a recipe from another mod that fails while it is read is skipped and logged as a
+  warning (`skipped recipe <id> when generating recipes`), so one broken recipe no longer stops the furnaces.
 
 Both need a world restart.
 

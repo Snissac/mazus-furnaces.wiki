@@ -37,6 +37,9 @@ Ingots and nuggets go to the [Bloomery](Bloomery), [Iron Furnace](Iron-Furnace) 
 (ores give 3 into 4 in the last two). Other ores go to the kilns, food to the Clay Kiln, and the rest to the
 [Pit Kiln](Pit-Kiln) and [Clay Kiln](Clay-Kiln). Modpacks can turn this off in the config.
 
+If another mod has a broken furnace recipe, Mazu's furnaces skip it and write a warning to the log instead of crashing
+(from version 0.4.1).
+
 ## Datapacks and KubeJS
 
 Recipes, recycling and fuels are all data, so modpacks can change them. See the [modpack guide](Modpack-Guide).
